@@ -390,14 +390,6 @@ npm run dev
 
 </details>
 
----
-
-## 📄 License
-
-MIT License — see [LICENSE](LICENSE) for details.
-
----
-
 <div align="center">
 
 **Built with ❤️ using Next.js, Claude AI & Supabase**
